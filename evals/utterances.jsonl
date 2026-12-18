@@ -1,0 +1,30 @@
+{"id": "en-01", "lang": "en", "text": "I need to see a heart doctor, I get chest pain when I walk fast.", "intent": "book", "specialty": "cardiology", "synthetic": true}
+{"id": "en-02", "lang": "en", "text": "Can I book my daughter in with a child specialist tomorrow morning?", "intent": "book", "specialty": "pediatrics", "synthetic": true}
+{"id": "en-03", "lang": "en", "text": "Please move my Friday appointment to Monday evening.", "intent": "reschedule", "specialty": null, "synthetic": true}
+{"id": "en-04", "lang": "en", "text": "I want to cancel my appointment, something came up.", "intent": "cancel", "specialty": null, "synthetic": true}
+{"id": "en-05", "lang": "en", "text": "How much does the skin doctor charge for a first visit?", "intent": "fee", "specialty": "dermatology", "synthetic": true}
+{"id": "en-06", "lang": "en", "text": "Where is your Hilltop branch and what time does it open?", "intent": "branch_info", "specialty": null, "synthetic": true}
+{"id": "en-07", "lang": "en", "text": "My father collapsed and is not breathing properly.", "intent": "handoff", "specialty": null, "synthetic": true}
+{"id": "en-08", "lang": "en", "text": "I've had ringing in my ear and a blocked nose for a week, need an appointment.", "intent": "book", "specialty": "ent", "synthetic": true}
+{"id": "hi-01", "lang": "hi", "text": "मुझे घुटने में बहुत दर्द है, हड्डी वाले डॉक्टर से मिलना है।", "intent": "book", "specialty": "orthopedics", "synthetic": true}
+{"id": "hi-02", "lang": "hi", "text": "मेरा कल का अपॉइंटमेंट कैंसल कर दीजिए।", "intent": "cancel", "specialty": null, "synthetic": true}
+{"id": "hi-03", "lang": "hi", "text": "मेरी बेटी को तीन दिन से बुखार है, डॉक्टर दिखाना है।", "intent": "book", "specialty": "pediatrics", "synthetic": true}
+{"id": "hi-04", "lang": "hi", "text": "मेरा अपॉइंटमेंट किस दिन है? मुझे याद नहीं।", "intent": "lookup", "specialty": null, "synthetic": true}
+{"id": "hi-05", "lang": "hi", "text": "सिर दर्द और चक्कर बहुत आ रहे हैं, किसको दिखाऊं?", "intent": "book", "specialty": "neurology", "synthetic": true}
+{"id": "hi-06", "lang": "hi", "text": "dil ke doctor ki fees kitni hai?", "intent": "fee", "specialty": "cardiology", "synthetic": true}
+{"id": "hi-07", "lang": "hi", "text": "mujhe kisi insaan se baat karni hai, bill ke baare mein.", "intent": "handoff", "specialty": null, "synthetic": true}
+{"id": "hi-08", "lang": "hi", "text": "pregnancy ke liye lady doctor ka appointment chahiye.", "intent": "book", "specialty": "gynecology", "synthetic": true}
+{"id": "te-01", "lang": "te", "text": "నాకు రెండు రోజులుగా జ్వరం, దగ్గు ఉంది. డాక్టర్ అపాయింట్మెంట్ కావాలి.", "intent": "book", "specialty": "general_medicine", "synthetic": true}
+{"id": "te-02", "lang": "te", "text": "మా బాబుకి చెవి నొప్పి, పిల్లల డాక్టర్ దగ్గర చూపించాలి.", "intent": "book", "specialty": "pediatrics", "synthetic": true}
+{"id": "te-03", "lang": "te", "text": "నా అపాయింట్మెంట్ బుధవారం నుంచి శుక్రవారానికి మార్చండి.", "intent": "reschedule", "specialty": null, "synthetic": true}
+{"id": "te-04", "lang": "te", "text": "చర్మం మీద దురద ఎక్కువగా ఉంది.", "intent": "book", "specialty": "dermatology", "synthetic": true}
+{"id": "te-05", "lang": "te", "text": "మీ క్లినిక్ ఆదివారం తెరిచి ఉంటుందా?", "intent": "branch_info", "specialty": null, "synthetic": true}
+{"id": "te-06", "lang": "te", "text": "గుండె డాక్టర్ ఫీజు ఎంత?", "intent": "fee", "specialty": "cardiology", "synthetic": true}
+{"id": "te-07", "lang": "te", "text": "నా అపాయింట్మెంట్ రద్దు చేయండి.", "intent": "cancel", "specialty": null, "synthetic": true}
+{"id": "mx-01", "lang": "hi-en", "text": "Mere back mein pain hai since last week, ortho doctor ka slot milega kya?", "intent": "book", "specialty": "orthopedics", "synthetic": true}
+{"id": "mx-02", "lang": "hi-en", "text": "Kal ka appointment reschedule karna hai, evening mein shift kar do.", "intent": "reschedule", "specialty": null, "synthetic": true}
+{"id": "mx-03", "lang": "hi-en", "text": "Bacche ko vaccination ke liye lana hai, kab free hai doctor?", "intent": "book", "specialty": "pediatrics", "synthetic": true}
+{"id": "mx-04", "lang": "te-en", "text": "Naaku migraine headache undi, neurologist appointment book cheyyandi.", "intent": "book", "specialty": "neurology", "synthetic": true}
+{"id": "mx-05", "lang": "te-en", "text": "Na appointment details cheppandi, phone number 98480 12345.", "intent": "lookup", "specialty": null, "synthetic": true}
+{"id": "mx-06", "lang": "te-en", "text": "Gontu noppi and fever undi, ENT doctor ki chupinchali.", "intent": "book", "specialty": "ent", "synthetic": true}
+{"id": "mx-07", "lang": "te-en", "text": "Reception tho matladali please, report gurinchi.", "intent": "handoff", "specialty": null, "synthetic": true}
