@@ -1,0 +1,26 @@
+[project]
+name = "clinic-voice-agent"
+version = "0.1.0"
+description = "Multilingual (English, Hindi, Telugu) clinic appointment voice agent demo with a fake clinic"
+authors = [{ name = "Naman Jaiswal" }]
+license = { text = "MIT" }
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "fastapi>=0.110",
+    "uvicorn>=0.27",
+    "openai>=1.30",
+    "pydantic>=2.5",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8", "httpx>=0.27"]
+
+[tool.setuptools]
+packages = ["clinic_agent", "clinic_agent.voice"]
+
+[tool.setuptools.package-data]
+clinic_agent = ["data/*.json"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
